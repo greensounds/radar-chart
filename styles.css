@@ -1,0 +1,15 @@
+.chart-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.select-container select {
+  width: 100%;
+  max-width: 220px;
+}
